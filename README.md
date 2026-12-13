@@ -11,10 +11,10 @@ Software developer based in Istanbul. I build local-first desktop apps, develope
 Here are five key open-source projects from my GitHub:
 
 <!-- PROJECTS:START -->
-- **[opentaskbar](https://github.com/alztrk/opentaskbar)** (★ 522 stars): Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11.
+- **[opentaskbar](https://github.com/alztrk/opentaskbar)** (★ 710 stars): Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11.
   Tags: `customization` `desktop` `dock` `gpui` `macos-dock`
 
-- **[opencode-ip-rotator](https://github.com/alztrk/opencode-ip-rotator)** (★ 53 stars): Automated Cloudflare WARP IP rotator and proxy service. Prevents HTTP 429 rate limits, tracks usage metrics with SQLite, and provides a management dashboard.
+- **[opencode-ip-rotator](https://github.com/alztrk/opencode-ip-rotator)** (★ 72 stars): Automated Cloudflare WARP IP rotator and proxy service. Prevents HTTP 429 rate limits, tracks usage metrics with SQLite, and provides a management dashboard.
   Tags: `ai-proxy` `cloudflare-warp` `docker-compose` `fastapi` `ip-rotator`
 
 - **[OpenWidget](https://github.com/alztrk/OpenWidget)** (★ 15 stars): Modern Windows desktop widget for real-time hardware monitoring, system telemetry, weather, media controls, and productivity tools.
